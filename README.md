@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi there 👋 I'm Jaaiwanth
+* 🎓 BTech CSE (AI & ML) student at VIT Chennai
+* 💻 Interested in Backend Development and AI
+* 🌱 Currently learning Node.js, Express.js and Data Structures
+* 🛠️ I build small projects to learn new technologies
+* 📫 Reach me: LinkedIn https://www.linkedin.com/in/jaaiwanth-k-16ba8331b/
+### I code in
+<img height="50" width="50" src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" />
+<img height="50" width="50" src="https://img.icons8.com/color/48/000000/c-programming.png" />
+<img width="50" height="50" src="https://img.icons8.com/color/48/python--v1.png" alt="python--v1"/>
+<img height="50" width="50" src="https://img.icons8.com/color/48/000000/html-5.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/css3.png" />
+<img height="50" width="50" src="https://img.icons8.com/color/48/000000/javascript.png"/>
+<img height="50" width="50" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/24/external-react-a-javascript-library-for-building-user-interfaces-logo-color-tal-revivo.png"/>
+<img height="50" width="50" src="https://img.icons8.com/fluent/48/000000/arduino.png"/>  <img height="50" width="50" src="https://img.icons8.com/fluency/48/sql.png"/>
+<img height="50" width="50" src="https://img.icons8.com/color/48/000000/nodejs.png"/>  <img height="50" width="50" src="https://img.icons8.com/color/48/express-js.png"/>
 
-<!--
-**Jaaiwanth/jaaiwanth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### IDE and Tools I Use
+<img height="50" width="50" src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png"/> <img height="50" width="50" src="https://img.icons8.com/color/50/000000/git.png"/> <img height="50" src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/> [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com)
+## LeetCode Stats
+![LeetCode Stats](https://leetcard.jacoblin.cool/jaaiwanth?theme=dark&font=Marmelad&ext=heatmap)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Jaaiwanth's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=jaaiwanth&bg_color=000000&color=8affb7&line=5dff52&point=20fe45&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)

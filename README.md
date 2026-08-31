@@ -13,5 +13,3 @@
 
 ## LeetCode Stats
 ![LeetCode Stats](https://leetcard.jacoblin.cool/jaaiwanth?theme=dark&font=Marmelad&ext=heatmap)
-
-[![Jaaiwanth's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=jaaiwanth&bg_color=000000&color=8affb7&line=5dff52&point=20fe45&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
